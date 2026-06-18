@@ -1,0 +1,12 @@
+# Compiled output
+ascii_editor
+ascii_editor.exe
+src/*.o
+
+# Saved canvas files
+*.txt
+
+# Editor/OS junk
+.DS_Store
+Thumbs.db
+*.swp
